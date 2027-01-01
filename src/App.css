@@ -1,0 +1,638 @@
+.app-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 42px 48px 72px;
+}
+
+.home-header {
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+.home-header h1 {
+  color: var(--heading);
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  margin: 8px 0 12px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.check-in {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.form-heading h2 {
+  color: var(--heading);
+  margin: 4px 0 0;
+  font-size: 1.35rem;
+}
+
+.date-field {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+legend,
+.reflection > span {
+  color: var(--heading);
+  display: block;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.mood-button {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 12px 6px;
+  cursor: pointer;
+}
+
+.mood-button > span {
+  color: var(--accent);
+  font-size: 1.35rem;
+}
+
+.mood-button small {
+  color: var(--muted);
+  font-size: 0.66rem;
+}
+
+.mood-button.selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.habit-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+
+.habit-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.habit-option input {
+  accent-color: var(--accent);
+}
+
+.reflection {
+  display: grid;
+  gap: 8px;
+}
+
+.reflection small {
+  color: var(--muted);
+  justify-self: end;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.primary-button {
+  color: #fff;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: 11px 18px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.status {
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.84rem;
+}
+
+textarea,
+input {
+  color: var(--text);
+  background: var(--input);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: inherit;
+  padding: 11px 12px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 82px;
+}
+
+textarea:focus,
+input:focus,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.intro {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.habit-ticker {
+  overflow: hidden;
+  border-block: 1px solid var(--border);
+  padding: 12px 0;
+  margin: 26px 0 34px;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 30s linear infinite;
+  color: var(--heading);
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+.ticker-group {
+  display: flex;
+  gap: 56px;
+  padding-right: 56px;
+}
+
+.ticker-track b {
+  color: var(--accent);
+  margin-right: 8px;
+}
+
+@keyframes ticker {
+  to { transform: translateX(-33.333333%); }
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.widget {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.widget-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.widget-heading h2 {
+  color: var(--heading);
+  margin: 4px 0 0;
+  font-size: 1.35rem;
+}
+
+.photo-widget {
+  grid-column: 1;
+  grid-row: 1;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-widget img {
+  display: block;
+  width: 100%;
+  flex: 1;
+  min-height: 360px;
+  object-fit: cover;
+  border-radius: 13px;
+}
+
+.photo-placeholder {
+  width: 100%;
+  flex: 1;
+  min-height: 360px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 5px;
+  color: var(--muted);
+  background: var(--accent-soft);
+  border: 1px dashed var(--border);
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.photo-placeholder span {
+  color: var(--accent);
+  font-size: 2rem;
+}
+
+.check-in-widget {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 28px;
+}
+
+.calendar-widget {
+  grid-column: 1;
+  grid-row: 2 / span 2;
+}
+
+.journal-widget {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.day-details {
+  grid-column: 2;
+  grid-row: 3;
+  min-width: 0;
+  padding: 18px 24px;
+  border-left: 4px solid var(--accent);
+}
+
+.day-details .widget-heading {
+  margin-bottom: 12px;
+}
+
+.day-details .detail-section {
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+.day-details .detail-section h3 {
+  margin-bottom: 5px;
+}
+
+.day-details .detail-habits {
+  gap: 6px;
+}
+
+.calendar-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.calendar-actions button,
+.small-button {
+  color: var(--heading);
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 7px 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.small-button input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.calendar-grid b {
+  color: var(--muted);
+  font-size: 0.72rem;
+  text-align: center;
+  padding-bottom: 6px;
+}
+
+.calendar-grid button {
+  aspect-ratio: 1;
+  min-width: 0;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.calendar-grid button:hover,
+.calendar-grid button.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.calendar-grid button.outside {
+  color: var(--muted);
+  opacity: 0.45;
+}
+
+.calendar-grid button.has-entry::after {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 4px;
+  margin: 2px auto 0;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+.calendar-dots {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  min-height: 5px;
+  margin-top: 2px;
+}
+
+.calendar-habit-dot,
+.legend-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+}
+
+.close-button {
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.detail-section {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.detail-section h3 {
+  color: var(--heading);
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+}
+
+.detail-section p {
+  margin: 0 0 8px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.detail-habits {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.detail-habits li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.detail-habits strong {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.calendar-detail {
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  margin: 18px 0 0;
+  padding-top: 14px;
+  font-size: 0.86rem;
+}
+
+.calendar-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--background);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.calendar-fullscreen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 28px clamp(24px, 5vw, 72px);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.calendar-fullscreen-header h2 {
+  color: var(--heading);
+  margin: 5px 0 0;
+  font-size: clamp(1.7rem, 4vw, 3rem);
+}
+
+.calendar-fullscreen-scroll {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  padding: 18px clamp(24px, 5vw, 72px) 64px;
+}
+
+.fullscreen-month {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 34px 0 48px;
+  scroll-margin-top: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.fullscreen-month h3 {
+  color: var(--heading);
+  margin: 0 0 18px;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.fullscreen-month .calendar-grid {
+  gap: 10px;
+}
+
+.fullscreen-month .calendar-grid button {
+  min-height: 78px;
+  font-size: 1.05rem;
+}
+
+.fullscreen-month .calendar-dots {
+  margin-top: 7px;
+}
+
+.fullscreen-month .calendar-habit-dot {
+  width: 7px;
+  height: 7px;
+}
+
+.journal-form {
+  display: grid;
+  gap: 10px;
+}
+
+.journal-form .small-button {
+  justify-self: end;
+}
+
+.journal-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.journal-list article {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
+.journal-list time {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.journal-list p {
+  color: var(--text);
+  line-height: 1.55;
+  margin: 5px 0 0;
+  white-space: pre-wrap;
+}
+
+/* Reuse the check-in form compactly inside the dashboard. */
+.check-in-widget .form-heading {
+  margin-bottom: 22px;
+}
+
+.check-in-widget .check-in {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.check-in-widget .mood-grid {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.check-in-widget .habit-list {
+  grid-template-columns: 1fr;
+}
+
+.check-in-widget .reflection textarea {
+  min-height: 72px;
+}
+
+.error-screen {
+  padding: 24px;
+  text-align: center;
+}
+
+.error-screen h1 {
+  color: var(--heading);
+  margin: 0 0 12px;
+}
+
+.error-screen p {
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 28px 20px 52px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-widget,
+  .check-in-widget,
+  .calendar-widget,
+  .journal-widget,
+  .day-details {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}

@@ -1,0 +1,62 @@
+:root {
+  --background: #f6f3ec;
+  --surface: #fffefa;
+  --input: #fffefa;
+  --text: #2f2a24;
+  --muted: #71685f;
+  --heading: #7a5c43;
+  --accent: #4a6b47;
+  --accent-soft: #edf1e8;
+  --border: #d9d2c7;
+
+  font-family: "Nunito", "Avenir Next Rounded", "SF Pro Rounded", ui-rounded,
+    system-ui, sans-serif;
+  color: var(--text);
+  background: var(--background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1f211c;
+    --surface: #292b25;
+    --input: #242620;
+    --text: #ede8dd;
+    --muted: #bcb6aa;
+    --heading: #c4a183;
+    --accent: #9dba8f;
+    --accent-soft: #343c31;
+    --border: #46483f;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  transition: filter 120ms ease, border-color 120ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
