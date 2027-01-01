@@ -4,7 +4,7 @@ import { CheckInForm } from './features/check-in/CheckInForm'
 import { dateFromKey, localDateKey } from './lib/dates'
 import './App.css'
 
-const trackerNames = ['In my calorie deficit', 'Worked out', 'Read', 'Emotions']
+const trackerNames = ['In my calorie deficit', 'Worked out', 'Read']
 const habitColors = ['#4A6B47', '#B36A4A', '#A88B53', '#7C79A8', '#5D8F95']
 
 function App() {
@@ -67,7 +67,11 @@ function App() {
       photoRecords.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
 
       setProfile(profileRecord)
-      setHabits(habitRecords.filter((habit) => !habit.archivedAt).sort((a, b) => a.sortOrder - b.sortOrder))
+      setHabits(
+        habitRecords
+          .filter((habit) => !habit.archivedAt && habit.name.trim().toLowerCase() !== 'emotions')
+          .sort((a, b) => a.sortOrder - b.sortOrder),
+      )
       setEntries(checkIns)
       setCheckInHabits(habitSelections)
       setJournalEntries(journal)
